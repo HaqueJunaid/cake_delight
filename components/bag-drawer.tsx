@@ -22,6 +22,7 @@ export function BagDrawer() {
     orderNumber: string;
     total: number;
     hasDelivery: boolean;
+    waUrl: string;
   } | null>(null);
   const [customerName, setCustomerName] = useState('');
   const [customerPhone, setCustomerPhone] = useState('');
@@ -80,7 +81,7 @@ export function BagDrawer() {
 
     window.open(waUrl, '_blank', 'noopener,noreferrer');
 
-    setOrderConfirmation({ orderNumber, total, hasDelivery });
+    setOrderConfirmation({ orderNumber, total, hasDelivery, waUrl });
     clearBag();
     setShowCheckout(false);
     setCustomerName('');
@@ -157,10 +158,19 @@ export function BagDrawer() {
                       {formatPrice(orderConfirmation.total)}
                     </span>
                   </div>
+                  <a
+                    href={orderConfirmation.waUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#25D366] text-[#0B2E17] hover:bg-[#1EBE5D] transition-colors duration-state-change font-body text-label-lg"
+                  >
+                    <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                    Open WhatsApp
+                  </a>
                   <button
                     type="button"
                     onClick={handleClose}
-                    className="mt-2 px-6 py-2.5 rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change font-body text-label-lg cursor-pointer"
+                    className="mt-1 px-6 py-2.5 rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change font-body text-label-lg cursor-pointer"
                   >
                     Continue browsing
                   </button>
