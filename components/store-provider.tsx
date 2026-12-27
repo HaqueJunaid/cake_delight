@@ -33,6 +33,7 @@ export interface SaveCakeInput {
   status: CakeStatus;
   dietaryLabels: DietaryLabel[];
   imageUrl: string;
+  gallery?: string[];
   featured?: boolean;
 }
 
