@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strawberry Pistachio Sponge — Marigold Bakehouse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4330ee59c084feee===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E08E45',
+        'success': '#005D16',
+        'warning': '#904D03',
+        'light-primary': '#981652',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8336A',
+        'light-on-primary-container': '#FFDFE6',
+        'light-secondary': '#904D03',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFA85C',
+        'light-on-secondary-container': '#743D00',
+        'light-tertiary': '#005D16',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007820',
+        'light-on-tertiary-container': '#97FE94',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADBE2',
+        'light-on-surface-variant': '#574147',
+        'light-outline': '#8A7177',
+        'light-outline-variant': '#DDBFC6',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB1C7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB1C7',
+        'dark-on-primary': '#650032',
+        'dark-primary-container': '#B8336A',
+        'dark-on-primary-container': '#FFDFE6',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#8D4B00',
+        'dark-on-secondary-container': '#FFCAA2',
+        'dark-tertiary': '#78DC77',
+        'dark-on-tertiary': '#00390A',
+        'dark-tertiary-container': '#007820',
+        'dark-on-tertiary-container': '#97FE94',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#574147',
+        'dark-on-surface-variant': '#DDBFC6',
+        'dark-outline': '#A58A90',
+        'dark-outline-variant': '#574147',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#AC2961',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared Storefront Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-variant text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bakery_dining</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Marigold Bakehouse</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#" class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">All cakes</a>
+          <a href="#" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Custom orders</a>
+          <a href="#" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Visit us</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <form class="hidden lg:flex items-center relative" onsubmit="event.preventDefault();">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search cakes..." aria-label="Search cakes" class="w-48 pl-9 pr-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-sm focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </form>
+          <button type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">local_mall</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Bag</span>
+            <span id="detail-bag-count" class="font-mono text-label-sm tabular-nums px-1.5 py-0.5 rounded-full bg-light-surface-variant text-light-primary" data-design-text-token="label-sm">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-section">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant">
+        <a href="#" class="hover:text-light-primary" data-design-text-token="body-sm">All cakes</a>
+        <span aria-hidden="true">/</span>
+        <a href="#" class="hover:text-light-primary" data-design-text-token="body-sm">Signature Layer</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-light-on-surface" data-design-text-token="body-sm">Strawberry Pistachio Sponge</span>
+      </nav>
+
+      <!-- Main Product Showcase -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Cake Gallery -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img id="main-cake-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrBZjs9Tv1QlJ0IyRfDRyIiUDxXW1tC77rNkKsidLuOZuA2UjxMnQmMh0BIB2nmatlWSVP0maSmcDNeXGr6-LKAcNbIQwkm0ANWjJI7jQGy4GU9uXmKFV-Ke8GkO3loqnOfXc-GZmcuOUtfy_iOAVPdZuGFgpNor26s_LWPv7roaVja1GzjwTVN0SNj3AquXrnec-RoA5loeUa2tzkDhZxK9dssUMyBwUOyPzOwj_9ox0byDMUGWDsA9ZS1XMeORjQmLYcFy" alt="Strawberry Pistachio Sponge cake" class="w-full aspect-square object-cover" data-stitch-original-src="b9bcfea9e2e266bd===../../images/cake_strawberry_pistachio.jpg">
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md">
+            <button type="button" onclick="swapPhoto(&#39;../../images/cake_strawberry_pistachio.jpg&#39;)" class="rounded overflow-hidden border-2 border-light-primary cursor-pointer">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZjs9Tv1QlJ0IyRfDRyIiUDxXW1tC77rNkKsidLuOZuA2UjxMnQmMh0BIB2nmatlWSVP0maSmcDNeXGr6-LKAcNbIQwkm0ANWjJI7jQGy4GU9uXmKFV-Ke8GkO3loqnOfXc-GZmcuOUtfy_iOAVPdZuGFgpNor26s_LWPv7roaVja1GzjwTVN0SNj3AquXrnec-RoA5loeUa2tzkDhZxK9dssUMyBwUOyPzOwj_9ox0byDMUGWDsA9ZS1XMeORjQmLYcFy" alt="Whole cake view" class="w-full aspect-square object-cover" data-stitch-original-src="b9bcfea9e2e266bd===../../images/cake_strawberry_pistachio.jpg">
+            </button>
+            <button type="button" onclick="swapPhoto(&#39;../../images/hero_celebration_cake.jpg&#39;)" class="rounded overflow-hidden border border-light-outline-variant hover:border-light-primary cursor-pointer">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgOZPVWsI-r_MUgrwqRDvnLC9eGSaLXIiiPm8FiweE_schScL13_irTysQ3JJ5b_fXdQo8TGz6tX7QO0KvM0uM2WlulC1WwiGoA3lN1XXbBt0dYJhj_k6Y_kIEwqgRirtsm6zNYOBjhIarzEfWIQUVy4GfDMbGGS0DBf72Ln644_xrS--9l8h8flN313CSvJrwJy0wiEHqgNmPIg6TlaX-d8qOrC51AxCho9d61zYev7lo50oMuCcz9zC2KgZHZ14" alt="Table styling view" class="w-full aspect-square object-cover" data-stitch-original-src="2995da743fd265dd===../../images/hero_celebration_cake.jpg">
+            </button>
+            <button type="button" onclick="swapPhoto(&#39;../../images/login_bakery_counter.jpg&#39;)" class="rounded overflow-hidden border border-light-outline-variant hover:border-light-primary cursor-pointer">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrpD4lCrLnUWC28sPIF2s_QIEqrdYsuNjP7KRG0kc_6IDmLU_elVxVyjobsC-iORcGWgNz0t47FgQt2NLwrm4Br7enEQuwtanF8J3rHdDNoDgWoz8-BbfI6kgOkYyYMmNeBQcGLW19j7nFJCabWnH_4Yu2B72U4d2uHj-kauZq-eEHcQK7zL3rarvrX_y16ntRZTsY7sAo3SqnK2Vdqfa7x-4Icar9Z9vVcyZJlU31jM2YptUPRCMT1giNdAugFQ" alt="Bakery counter display" class="w-full aspect-square object-cover" data-stitch-original-src="e4ae8549fa31da30===../../images/login_bakery_counter.jpg">
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Details & Ordering Controls -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="w-fit inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-tertiary">
+              <span class="font-body text-label-sm" data-design-text-token="label-sm">In stock for pickup</span>
+            </span>
+            <h1 class="font-headline text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Strawberry Pistachio Sponge
+            </h1>
+            <p id="selected-price" class="font-mono text-headline-md tabular-nums text-light-on-surface" data-design-text-token="headline-md">
+              $54.00
+            </p>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Three tender layers of roasted Sicilian pistachio sponge filled with slow-simmered strawberry compote and whipped pistachio Swiss meringue buttercream.
+            </p>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Select size</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" onclick="selectSize(54, this)" class="size-btn p-3 rounded border-2 border-light-primary bg-light-surface-variant text-left cursor-pointer">
+                <span class="font-body text-label-lg text-light-primary block" data-design-text-token="label-lg">6″ Cake</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">8–10 slices</span>
+              </button>
+              <button type="button" onclick="selectSize(72, this)" class="size-btn p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-left cursor-pointer">
+                <span class="font-body text-label-lg text-light-on-surface block" data-design-text-token="label-lg">8″ Cake</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">12–16 slices</span>
+              </button>
+              <button type="button" onclick="selectSize(96, this)" class="size-btn p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-left cursor-pointer">
+                <span class="font-body text-label-lg text-light-on-surface block" data-design-text-token="label-lg">10″ Cake</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">20–24 slices</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Fulfillment -->
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Fulfillment</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer">
+                <input type="radio" name="fulfillment" checked class="text-light-primary focus:ring-light-primary">
+                <div>
+                  <span class="font-body text-label-md text-light-on-surface block" data-design-text-token="label-md">Bakery pickup</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">418 Alder St · Tomorrow</span>
+                </div>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer">
+                <input type="radio" name="fulfillment" class="text-light-primary focus:ring-light-primary">
+                <div>
+                  <span class="font-body text-label-md text-light-on-surface block" data-design-text-token="label-md">Local delivery</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Morning courier · +$12</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Optional Inscription -->
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Chocolate plaque inscription (optional)</span>
+            <input type="text" maxlength="40" placeholder="e.g. Happy Birthday, Maya!" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div id="added-toast" hidden class="px-4 py-3 rounded bg-light-surface-container-low border border-light-outline-variant text-light-tertiary font-body text-body-sm" role="status">
+            Added Strawberry Pistachio Sponge to your bag.
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addDetailToBag()" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change cursor-pointer">
+            <span id="add-btn-label" class="font-body text-label-lg" data-design-text-token="label-lg">Add to bag — $54.00</span>
+          </button>
+
+          <!-- Allergens & Care -->
+          <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-1">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Ingredients &amp; care</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Contains dairy, eggs, wheat, and tree nuts (pistachio). Keep refrigerated and bring to room temperature 45 minutes before serving.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Cakes -->
+      <section class="pt-section border-t border-light-outline-variant flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+          Pairs well with
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqHELBqbKw5kOAFvI6KiesCzBj51mIwzg1baSMLXRC5WSH9TqSp-tVrNmOhZ8Itfy2XDU9cgfhyCPv3Ko2911iP9EJ2isq9ei-GqaGku5Dj8eNcQX_-rvKbzQVHs0i-ftzUuBcnegXfygvy5mgOfI08ZAe6kVxiu97J44yNDfttUTVGQapI4JprddFIixtFbjOW3Cj8yR8lLxccLGIf0WNnYMKQYM8zjcjuhvWi-5zQg2swWQFKuMRPQ" alt="Honeyed Fig &amp; Mascarpone" class="w-full aspect-square object-cover" data-stitch-original-src="d08945a158a7d584===../../images/cake_honey_fig.jpg">
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Honeyed Fig &amp; Mascarpone</span>
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$62.00</span>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNjGziPR92E088DaWNvurlYMTJuPbKOi5j8_EdU6wuASrClVUPb8cpRSiF9KyxOALonuUU6UqnujMDRFHXK1TT9841Tzn-qrtFA0E4Hi3Xd6sbHx-x3R5IsO94dFym-Q16m-fzpU7YGm7A31v8_DQnIdzBuhUQekHSF9E-bhr6FWBypleOlLhNtJ5NeJhfdMCY4L0TbSlPgx0jJnM26c-hlkqaksQvEkdXDQ8_X5yIyh3LxR7YI6r-PNmE_MPw8d5S" alt="Lemon &amp; Elderflower" class="w-full aspect-square object-cover" data-stitch-original-src="56a7b4b53b350084===../../images/cake_lemon_elderflower.jpg">
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Lemon &amp; Elderflower</span>
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$52.00</span>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwoVuhmRN7xIik7JxZTUFq1_rC6aFjPdkCI7OJ3wAmCz_y9U_joprbLMbFDD3IWmpsyVOkkuTldH_cI8PzoVURB2DblaoOK0wHqEKWRM3LmCLCIERQ0fseSgL9EVJsHeYVgGOQDtYMChTIi5UNeo9m8tBa1qu7hos7Dq1JBkzF2V6Ju9yPuhh1b84ZmPGnIlGDxbjcy028zs8iHNE1kkDk3xfpGDfq6X9n5jK_43XVEGHriSS6W-CE1D8134Oo8vA" alt="Brown Butter Poached Pear" class="w-full aspect-square object-cover" data-stitch-original-src="8b4f82a54d744dd9===../../images/cake_brown_butter_pear.jpg">
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Brown Butter Poached Pear</span>
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface" data-design-text-token="mono-md">$56.00</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Storefront Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Marigold Bakehouse</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">418 Alder Street · Open Tue–Sun, 8am–6pm</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">All cakes</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Custom cake inquiry</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Staff sign in</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function swapPhoto(src) {
+      document.getElementById('main-cake-photo').src = src;
+    }
+
+    function selectSize(price, activeBtn) {
+      document.querySelectorAll('.size-btn').forEach((btn) => {
+        btn.className = 'size-btn p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-left cursor-pointer';
+      });
+      activeBtn.className = 'size-btn p-3 rounded border-2 border-light-primary bg-light-surface-variant text-left cursor-pointer';
+      const formatted = `$${price.toFixed(2)}`;
+      document.getElementById('selected-price').textContent = formatted;
+      document.getElementById('add-btn-label').textContent = `Add to bag — ${formatted}`;
+    }
+
+    function addDetailToBag() {
+      const badge = document.getElementById('detail-bag-count');
+      badge.textContent = String(Number(badge.textContent) + 1);
+      document.getElementById('added-toast').hidden = false;
+    }
+  </script>
+
+
+</body></html>

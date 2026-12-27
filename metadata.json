@@ -1,0 +1,6 @@
+{
+  "name": "Marigold Bakehouse",
+  "description": "Artisan layer cakes, seasonal pastries, custom celebration orders, and baker admin catalog for Marigold Bakehouse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

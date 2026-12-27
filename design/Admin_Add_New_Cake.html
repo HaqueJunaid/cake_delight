@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Cake — Marigold Bakehouse Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4330ee59c084feee===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E08E45',
+        'success': '#005D16',
+        'warning': '#904D03',
+        'light-primary': '#981652',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8336A',
+        'light-on-primary-container': '#FFDFE6',
+        'light-secondary': '#904D03',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFA85C',
+        'light-on-secondary-container': '#743D00',
+        'light-tertiary': '#005D16',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007820',
+        'light-on-tertiary-container': '#97FE94',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADBE2',
+        'light-on-surface-variant': '#574147',
+        'light-outline': '#8A7177',
+        'light-outline-variant': '#DDBFC6',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB1C7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB1C7',
+        'dark-on-primary': '#650032',
+        'dark-primary-container': '#B8336A',
+        'dark-on-primary-container': '#FFDFE6',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#8D4B00',
+        'dark-on-secondary-container': '#FFCAA2',
+        'dark-tertiary': '#78DC77',
+        'dark-on-tertiary': '#00390A',
+        'dark-tertiary-container': '#007820',
+        'dark-on-tertiary-container': '#97FE94',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#574147',
+        'dark-on-surface-variant': '#DDBFC6',
+        'dark-outline': '#A58A90',
+        'dark-outline-variant': '#574147',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#AC2961',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <!-- Persistent Left Navigation Rail (Identical Shell) -->
+    <aside class="w-60 shrink-0 min-h-screen bg-light-surface-container-low border-r border-light-outline-variant flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-variant text-light-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bakery_dining</span>
+          </span>
+          <div>
+            <span class="font-headline text-title-lg text-light-on-surface block leading-tight" data-design-text-token="title-lg">Marigold</span>
+            <span class="font-body text-label-md text-light-on-surface-variant block" data-design-text-token="label-md">Bakehouse Admin</span>
+          </div>
+        </div>
+
+        <nav aria-label="Admin navigation" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-body text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cake</span>
+            <span>All cakes</span>
+          </a>
+          <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-light-surface-variant text-light-primary font-body text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">add_circle</span>
+            <span>Add new cake</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change font-body text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+            <span>View storefront</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-body text-label-md shrink-0" data-design-text-token="label-md">
+            CB
+          </span>
+          <div class="min-w-0">
+            <p class="font-body text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Claire Beaumont</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Head Baker</p>
+          </div>
+        </div>
+        <button type="button" aria-label="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-xl">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+        <!-- Page Header -->
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <a href="#" class="inline-flex items-center gap-1 font-body text-label-md text-light-on-surface-variant hover:text-light-primary w-fit mb-1" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Back to all cakes</span>
+            </a>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Add new cake
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Add a new cake to the storefront catalog with pricing, tasting notes, and pickup availability.
+            </p>
+          </div>
+        </header>
+
+        <form id="add-cake-form" onsubmit="handleSaveCake(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Left Column: Details & Pricing -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <section class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Cake details
+              </h2>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Cake name</span>
+                <input id="cake-name" type="text" required placeholder="e.g. Raspberry Rosewater Chiffon" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+              </label>
+
+              <!-- COMPONENT: select-native -->
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Category</span>
+                <select id="cake-category" required class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary cursor-pointer">
+                  <option value disabled selected data-design-text-token="body-md">Choose a category</option>
+                  <option value="signature" data-design-text-token="body-md">Signature Layer Cakes</option>
+                  <option value="seasonal" data-design-text-token="body-md">Seasonal Fruit</option>
+                  <option value="celebration" data-design-text-token="body-md">Celebration &amp; Tiered</option>
+                  <option value="tarts" data-design-text-token="body-md">Tarts &amp; Loaves</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Tasting notes &amp; description</span>
+                <textarea id="cake-notes" rows="4" placeholder="Describe sponge, filling, frosting, and seasonal garnishes..." class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change"></textarea>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Shown on the cake details page and search previews.</span>
+              </label>
+            </section>
+
+            <section class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Pricing &amp; sizing
+              </h2>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Base price (USD)</span>
+                  <div class="relative flex items-center">
+                    <span class="font-mono text-mono-md text-light-on-surface-variant absolute left-3.5 pointer-events-none" data-design-text-token="mono-md">$</span>
+                    <input id="cake-price" type="number" step="0.01" min="1" required placeholder="56.00" class="w-full pl-8 pr-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-mono text-mono-md tabular-nums focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Recommended servings</span>
+                  <input id="cake-servings" type="text" placeholder="e.g. 8–10 slices" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Photo, Availability, Dietary Tags -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <section class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Cake photo
+              </h2>
+              <div class="rounded bg-light-surface-container-low border border-dashed border-light-outline p-gutter-lg flex flex-col items-center justify-center text-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-variant text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_a_photo</span>
+                </span>
+                <div class="flex flex-col gap-1">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Upload a studio cake photo</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Square 1:1 JPG or PNG, up to 5 MB</span>
+                </div>
+                <label class="mt-1 inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-body text-label-md cursor-pointer transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Choose image</span>
+                  <input type="file" accept="image/*" class="sr-only">
+                </label>
+              </div>
+            </section>
+
+            <section class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Availability &amp; dietary
+              </h2>
+
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Storefront status</span>
+                <select class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary cursor-pointer">
+                  <option value="in_stock" selected data-design-text-token="body-md">In stock — Ready for pickup &amp; delivery</option>
+                  <option value="seasonal" data-design-text-token="body-md">Seasonal — Limited weekend bake</option>
+                  <option value="draft" data-design-text-token="body-md">Draft — Hidden from storefront</option>
+                </select>
+              </label>
+
+              <div class="flex flex-col gap-2">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Dietary labels</span>
+                <div class="grid grid-cols-2 gap-2">
+                  <label class="inline-flex items-center gap-2 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Nut-free</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Gluten-free</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Vegan</span>
+                  </label>
+                  <label class="inline-flex items-center gap-2 p-2.5 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Contains dairy</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <div id="save-feedback" hidden class="px-4 py-3 rounded bg-light-surface-container-low border border-light-outline-variant text-light-tertiary font-body text-body-sm" role="status">
+              Cake published to the Marigold Bakehouse storefront.
+            </div>
+
+            <!-- Action Bar -->
+            <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-2">
+              <!-- COMPONENT: button-tertiary -->
+              <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Cancel</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;save-feedback&#39;).hidden = false;" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change cursor-pointer">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Save as draft</span>
+              </button>
+
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change cursor-pointer">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Publish cake</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function handleSaveCake(event) {
+      event.preventDefault();
+      document.getElementById('save-feedback').hidden = false;
+    }
+  </script>
+
+
+</body></html>
